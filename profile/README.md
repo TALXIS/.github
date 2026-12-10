@@ -8,14 +8,16 @@
 
 **TALXIS** is the toolchain that ties it together:
 
-- **[Build system](https://github.com/TALXIS/tools-devkit-build)** - compile solutions from source with MSBuild, validate before deployment
-- **[Devcontainers](https://github.com/TALXIS/tools-agentbox)** - pre-configured environments for coding agents
-- **[CLI + MCP server](https://github.com/TALXIS/tools-cli)** - scaffolding, deployment, data access, schema management
-- **[React controls](https://github.com/TALXIS/base-controls)** - extend the platform with richer UI patterns (grids, lookups, file management, maps)
-- **[UBML](https://github.com/TALXIS/ubml)** - a notation that gives coding agents direction by describing what a business actually needs
 - **[Skills](https://github.com/TALXIS/skills)** - plugins that teach Claude Code and GitHub Copilot the workflow
-- **[Solution framework](https://github.com/TALXIS/platform-metadata)** - Dataverse solutions loaded, layered and validated locally, as a library
+- **[CLI](https://github.com/TALXIS/cli)** - `txc` and its MCP server: scaffolding, deployment, data access, schema management
+- **[SDK](https://github.com/TALXIS/sdk)** - compile solutions from source with MSBuild, validate before deployment
+- **[Templates](https://github.com/TALXIS/templates)** - solution components initialized locally from templates
+- **[AgentBox](https://github.com/TALXIS/tools-agentbox)** - pre-configured environments for coding agents
+- **[TestKit](https://github.com/TALXIS/testkit)** - UI tests written in plain language
+- **[Metadata](https://github.com/TALXIS/metadata)** - the solution framework as a library: Dataverse solutions loaded, layered and validated locally
+- **[Frontend](https://github.com/TALXIS/base-controls)** - React controls that extend the platform with richer UI patterns (grids, lookups, file management, maps)
 - **Backend (in design)** - a Dataverse-compatible backend that runs on your machine, in your data center, or with no connection at all
+- **[UBML](https://github.com/TALXIS/ubml)** - a notation that gives coding agents direction by describing what a business actually needs
 
 **New here?** Take the [lab](https://github.com/TALXIS/lab): build a real app with your coding agent, step by step.
 
