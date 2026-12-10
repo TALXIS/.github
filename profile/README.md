@@ -2,6 +2,8 @@
 
 [![Docs](https://img.shields.io/badge/docs-talxis.com-blue)](https://docs.talxis.com) [![Discussions](https://img.shields.io/badge/ask-questions-orange)](https://github.com/TALXIS/questions/discussions) [![Get started](https://img.shields.io/badge/get_started-lab-brightgreen)](https://github.com/TALXIS/lab)
 
+**Ship what your coding agent built and have IT be okay with it**
+
 **Power Platform** is the industry standard for enterprise software. It gives you a **database**, **API**, **frontend**, **security** and **extensibility** from declarative metadata. Most business app features don't need to be coded from the ground up. Coding agents operate over a smaller footprint here, stay better focused, and you don't carry the weight of maintaining code that the platform already handles. You get governance, standardization and managed deployment of apps and agents at scale with significantly less vendor lock-in and unmanageable code.
 
 **TALXIS** is the toolchain that ties it together:
