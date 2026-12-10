@@ -9,13 +9,13 @@
 **TALXIS** is the toolchain that ties it together:
 
 - **[Frontend](https://github.com/TALXIS/base-controls)** - the pieces your agent composes a UI from, instead of generating thousands of lines into your repository: stable components designed to work together, used one by one or, soon, as the complete app host ready to deploy as a static web app
+- **Backend (WIP private)** - a Dataverse-compatible backend that runs on your machine, in your data center, or with no connection at all
 - **[Skills](https://github.com/TALXIS/skills)** - plugins that teach Claude Code and GitHub Copilot the workflow
 - **[CLI](https://github.com/TALXIS/cli)** - `txc` and its MCP server: scaffolding, deployment, data access, schema management
 - **[SDK](https://github.com/TALXIS/sdk)** - compile solutions from source with MSBuild, validate before deployment
 - **[AgentBox](https://github.com/TALXIS/agentbox)** - pre-configured environments for coding agents
 - **[TestKit](https://github.com/TALXIS/testkit)** - UI tests written in plain language
 - **[Metadata](https://github.com/TALXIS/metadata)** - the solution framework as a library: Dataverse solutions loaded, layered and validated locally
-- **Backend (in design)** - a Dataverse-compatible backend that runs on your machine, in your data center, or with no connection at all
 - **[UBML](https://github.com/TALXIS/ubml)** - a notation that gives coding agents direction by describing what a business actually needs
 
 **New here?** Take the [lab](https://github.com/TALXIS/lab): build a real app with your coding agent, step by step.
