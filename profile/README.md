@@ -1,19 +1,26 @@
 [![CLI](https://img.shields.io/nuget/v/TALXIS.CLI?label=CLI&color=purple)](https://www.nuget.org/packages/TALXIS.CLI) [![SDK](https://img.shields.io/nuget/v/TALXIS.DevKit.Build.Sdk?label=SDK&color=blue)](https://www.nuget.org/packages/TALXIS.DevKit.Build.Sdk) [![Controls](https://img.shields.io/nuget/v/TALXIS.Controls.FileExplorer.Package?label=Controls&color=green)](https://www.nuget.org/packages?q=TALXIS.Controls)
 
-[![Docs](https://img.shields.io/badge/docs-talxis.com-blue)](https://docs.talxis.com) [![Discussions](https://img.shields.io/badge/ask-questions-orange)](https://github.com/TALXIS/questions/discussions) [![Get started](https://img.shields.io/badge/get_started-lab-brightgreen)](https://github.com/TALXIS/lab)
+[![Docs](https://img.shields.io/badge/docs-talxis.com-blue)](https://docs.talxis.com) [![Discussions](https://img.shields.io/badge/ask-questions-orange)](https://github.com/TALXIS/community/discussions) [![Get started](https://img.shields.io/badge/get_started-lab-brightgreen)](https://github.com/TALXIS/lab)
 
-**Ship what your coding agent built and have IT be okay with it**
+**Where vibe-coded apps get serious.** Let your coding agent compose Power Platform apps and validate them locally, immediately, without a live Dataverse environment. For teams already on Power Platform, and for apps that have outgrown their app builder.
 
 **Power Platform** is the industry standard for enterprise software. It gives you a **database**, **API**, **frontend**, **security** and **extensibility** from declarative metadata. Most business app features don't need to be coded from the ground up. Coding agents operate over a smaller footprint here, stay better focused, and you don't carry the weight of maintaining code that the platform already handles. You get governance, standardization and managed deployment of apps and agents at scale with significantly less vendor lock-in and unmanageable code.
 
 **TALXIS** is the toolchain that ties it together:
 
-- **Build system** - compile solutions from source with MSBuild, validate before deployment
-- **Devcontainers** - pre-configured environments for coding agents
-- **CLI + MCP server** - scaffolding, deployment, data access, schema management
-- **React controls** - extend the platform with richer UI patterns (grids, lookups, file management, maps)
+- **[Build system](https://github.com/TALXIS/tools-devkit-build)** - compile solutions from source with MSBuild, validate before deployment
+- **[Devcontainers](https://github.com/TALXIS/tools-agentbox)** - pre-configured environments for coding agents
+- **[CLI + MCP server](https://github.com/TALXIS/tools-cli)** - scaffolding, deployment, data access, schema management
+- **[React controls](https://github.com/TALXIS/base-controls)** - extend the platform with richer UI patterns (grids, lookups, file management, maps)
 - **[UBML](https://github.com/TALXIS/ubml)** - a notation that gives coding agents direction by describing what a business actually needs
+- **[Skills](https://github.com/TALXIS/skills)** - plugins that teach Claude Code and GitHub Copilot the workflow
+- **[Solution framework](https://github.com/TALXIS/platform-metadata)** - Dataverse solutions loaded, layered and validated locally, as a library
+- **Backend (in design)** - a Dataverse-compatible backend that runs on your machine, in your data center, or with no connection at all
+
+**New here?** Take the [lab](https://github.com/TALXIS/lab): build a real app with your coding agent, step by step.
 
 The goal is to shift focus from implementing unnecessary code to understanding the business and building the right things with minimum code and maintenance burden. Source files in git, CI that validates before anything touches an environment, and components you don't have to build from scratch.
 
 Commercial support and services provided by [@NETWORG](https://www.networg.com). Priority support at [support.networg.com](https://support.networg.com).
+
+<sub>Microsoft, Power Platform and Dataverse are trademarks of the Microsoft group of companies. TALXIS is an independent project and is not affiliated with or endorsed by Microsoft.</sub>
