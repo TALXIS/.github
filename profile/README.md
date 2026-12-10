@@ -11,7 +11,6 @@
 - **[Skills](https://github.com/TALXIS/skills)** - plugins that teach Claude Code and GitHub Copilot the workflow
 - **[CLI](https://github.com/TALXIS/cli)** - `txc` and its MCP server: scaffolding, deployment, data access, schema management
 - **[SDK](https://github.com/TALXIS/sdk)** - compile solutions from source with MSBuild, validate before deployment
-- **[Templates](https://github.com/TALXIS/templates)** - solution components initialized locally from templates
 - **[AgentBox](https://github.com/TALXIS/tools-agentbox)** - pre-configured environments for coding agents
 - **[TestKit](https://github.com/TALXIS/testkit)** - UI tests written in plain language
 - **[Metadata](https://github.com/TALXIS/metadata)** - the solution framework as a library: Dataverse solutions loaded, layered and validated locally
